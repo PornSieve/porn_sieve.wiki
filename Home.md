@@ -39,7 +39,7 @@ The predictor also has two additional components: the encoder and a Principal Co
 
 The ThreadedFit class is a Qt-Compatable thread which fits the encoder (tag -> array position), the PCA class, and the Random Forest, then saves it in the background.
 
-## Scraper ##
+## The Scraper ##
 
 We have this broken up into two files: site_interfaces.py and scraper.py. Site interfaces grabs the data from a given site and returns it to the function requesting that information. The function requesting the information will mostly be the PopulateQ thread found in scraper.py. I tried to keep the site interfaces as flat as possible, so most of the logic for what site data to get and what to do with it is located in PopulateQ. 
 
